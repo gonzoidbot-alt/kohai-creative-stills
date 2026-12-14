@@ -13518,5 +13518,1253 @@
     "confidence": 0.2
    }
   }
+ },
+ "pv-law-citecheck-9x16": {
+  "score": 50.9,
+  "band": "Average (1–2%)",
+  "risk": 0.48,
+  "fix": "cta",
+  "backend": "venice-fallback",
+  "scored_at": "2026-12-14 09:14",
+  "answers": {
+   "stop": {
+    "type": "noul",
+    "noul": 0.47
+   },
+   "hook": {
+    "type": "score",
+    "score": 2.09,
+    "legend": {
+     "0": "Scrolled past without registering",
+     "1": "Noticed but kept moving",
+     "2": "Watched most of it",
+     "3": "Watched to the end",
+     "4": "Would share or comment"
+    },
+    "probabilities": {
+     "0": 0.01,
+     "1": 0.23,
+     "2": 0.43,
+     "3": 0.32,
+     "4": 0.01
+    },
+    "confidence": 0.51
+   },
+   "clarity": {
+    "type": "score",
+    "score": 1.85,
+    "legend": {
+     "0": "Confusing",
+     "1": "Clear after effort",
+     "2": "Clear immediately",
+     "3": "Clear and personally relevant"
+    },
+    "probabilities": {
+     "0": 0.04,
+     "1": 0.39,
+     "2": 0.26,
+     "3": 0.31
+    },
+    "confidence": 0.08
+   },
+   "brand": {
+    "type": "score",
+    "score": 0.87,
+    "legend": {
+     "0": "No",
+     "1": "Barely",
+     "2": "Probably",
+     "3": "Yes, memorable"
+    },
+    "probabilities": {
+     "0": 0.29,
+     "1": 0.57,
+     "2": 0.13,
+     "3": 0.01
+    },
+    "confidence": 0.56
+   },
+   "cta": {
+    "type": "score",
+    "score": 1.82,
+    "legend": {
+     "0": "None",
+     "1": "Weak",
+     "2": "Decent",
+     "3": "Strong"
+    },
+    "probabilities": {
+     "0": 0.03,
+     "1": 0.28,
+     "2": 0.53,
+     "3": 0.16
+    },
+    "confidence": 0.5
+   },
+   "native": {
+    "type": "noul",
+    "noul": 0.5
+   },
+   "risk": {
+    "type": "noul",
+    "noul": 0.48
+   },
+   "next_fix": {
+    "type": "choice",
+    "choice": "cta",
+    "probabilities": {
+     "hook1": 0.27,
+     "product": 0.07,
+     "outcome": 0.2,
+     "persona": 0.09,
+     "cta": 0.37
+    },
+    "confidence": 0.21
+   }
+  }
+ },
+ "pv-law-citecheck-4x5": {
+  "score": 54.0,
+  "band": "Average (1–2%)",
+  "risk": 0.6,
+  "fix": "cta",
+  "backend": "venice-fallback",
+  "scored_at": "2026-12-14 09:14",
+  "answers": {
+   "stop": {
+    "type": "noul",
+    "noul": 0.48
+   },
+   "hook": {
+    "type": "score",
+    "score": 2.3,
+    "legend": {
+     "0": "Scrolled past without registering",
+     "1": "Noticed but kept moving",
+     "2": "Watched most of it",
+     "3": "Watched to the end",
+     "4": "Would share or comment"
+    },
+    "probabilities": {
+     "0": 0,
+     "1": 0.14,
+     "2": 0.44,
+     "3": 0.41,
+     "4": 0.01
+    },
+    "confidence": 0.52
+   },
+   "clarity": {
+    "type": "score",
+    "score": 1.98,
+    "legend": {
+     "0": "Confusing",
+     "1": "Clear after effort",
+     "2": "Clear immediately",
+     "3": "Clear and personally relevant"
+    },
+    "probabilities": {
+     "0": 0.03,
+     "1": 0.33,
+     "2": 0.27,
+     "3": 0.37
+    },
+    "confidence": 0
+   },
+   "brand": {
+    "type": "score",
+    "score": 0.94,
+    "legend": {
+     "0": "No",
+     "1": "Barely",
+     "2": "Probably",
+     "3": "Yes, memorable"
+    },
+    "probabilities": {
+     "0": 0.26,
+     "1": 0.56,
+     "2": 0.16,
+     "3": 0.02
+    },
+    "confidence": 0.54
+   },
+   "cta": {
+    "type": "score",
+    "score": 2.09,
+    "legend": {
+     "0": "None",
+     "1": "Weak",
+     "2": "Decent",
+     "3": "Strong"
+    },
+    "probabilities": {
+     "0": 0.02,
+     "1": 0.17,
+     "2": 0.52,
+     "3": 0.29
+    },
+    "confidence": 0.5
+   },
+   "native": {
+    "type": "noul",
+    "noul": 0.43
+   },
+   "risk": {
+    "type": "noul",
+    "noul": 0.6
+   },
+   "next_fix": {
+    "type": "choice",
+    "choice": "cta",
+    "probabilities": {
+     "hook1": 0.26,
+     "product": 0.04,
+     "outcome": 0.24,
+     "persona": 0.13,
+     "cta": 0.33
+    },
+    "confidence": 0.16
+   }
+  }
+ },
+ "pv-law-citecheck-1x1": {
+  "score": 55.9,
+  "band": "Average (1–2%)",
+  "risk": 0.48,
+  "fix": "cta",
+  "backend": "venice-fallback",
+  "scored_at": "2026-12-14 09:14",
+  "answers": {
+   "stop": {
+    "type": "noul",
+    "noul": 0.53
+   },
+   "hook": {
+    "type": "score",
+    "score": 2.33,
+    "legend": {
+     "0": "Scrolled past without registering",
+     "1": "Noticed but kept moving",
+     "2": "Watched most of it",
+     "3": "Watched to the end",
+     "4": "Would share or comment"
+    },
+    "probabilities": {
+     "0": 0,
+     "1": 0.12,
+     "2": 0.44,
+     "3": 0.43,
+     "4": 0.01
+    },
+    "confidence": 0.52
+   },
+   "clarity": {
+    "type": "score",
+    "score": 2.18,
+    "legend": {
+     "0": "Confusing",
+     "1": "Clear after effort",
+     "2": "Clear immediately",
+     "3": "Clear and personally relevant"
+    },
+    "probabilities": {
+     "0": 0.02,
+     "1": 0.23,
+     "2": 0.3,
+     "3": 0.45
+    },
+    "confidence": 0.18
+   },
+   "brand": {
+    "type": "score",
+    "score": 1.05,
+    "legend": {
+     "0": "No",
+     "1": "Barely",
+     "2": "Probably",
+     "3": "Yes, memorable"
+    },
+    "probabilities": {
+     "0": 0.19,
+     "1": 0.6,
+     "2": 0.19,
+     "3": 0.02
+    },
+    "confidence": 0.58
+   },
+   "cta": {
+    "type": "score",
+    "score": 1.94,
+    "legend": {
+     "0": "None",
+     "1": "Weak",
+     "2": "Decent",
+     "3": "Strong"
+    },
+    "probabilities": {
+     "0": 0.03,
+     "1": 0.21,
+     "2": 0.56,
+     "3": 0.2
+    },
+    "confidence": 0.53
+   },
+   "native": {
+    "type": "noul",
+    "noul": 0.4
+   },
+   "risk": {
+    "type": "noul",
+    "noul": 0.48
+   },
+   "next_fix": {
+    "type": "choice",
+    "choice": "cta",
+    "probabilities": {
+     "hook1": 0.2,
+     "product": 0.04,
+     "outcome": 0.24,
+     "persona": 0.09,
+     "cta": 0.43
+    },
+    "confidence": 0.29
+   }
+  }
+ },
+ "pv-law-motionsum-9x16": {
+  "score": 53.2,
+  "band": "Average (1–2%)",
+  "risk": 0.37,
+  "fix": "outcome",
+  "backend": "venice-fallback",
+  "scored_at": "2026-12-14 09:14",
+  "answers": {
+   "stop": {
+    "type": "noul",
+    "noul": 0.6
+   },
+   "hook": {
+    "type": "score",
+    "score": 2.09,
+    "legend": {
+     "0": "Scrolled past without registering",
+     "1": "Noticed but kept moving",
+     "2": "Watched most of it",
+     "3": "Watched to the end",
+     "4": "Would share or comment"
+    },
+    "probabilities": {
+     "0": 0.01,
+     "1": 0.2,
+     "2": 0.49,
+     "3": 0.29,
+     "4": 0.01
+    },
+    "confidence": 0.56
+   },
+   "clarity": {
+    "type": "score",
+    "score": 1.75,
+    "legend": {
+     "0": "Confusing",
+     "1": "Clear after effort",
+     "2": "Clear immediately",
+     "3": "Clear and personally relevant"
+    },
+    "probabilities": {
+     "0": 0.05,
+     "1": 0.4,
+     "2": 0.29,
+     "3": 0.26
+    },
+    "confidence": 0.14
+   },
+   "brand": {
+    "type": "score",
+    "score": 1.09,
+    "legend": {
+     "0": "No",
+     "1": "Barely",
+     "2": "Probably",
+     "3": "Yes, memorable"
+    },
+    "probabilities": {
+     "0": 0.18,
+     "1": 0.58,
+     "2": 0.21,
+     "3": 0.03
+    },
+    "confidence": 0.55
+   },
+   "cta": {
+    "type": "score",
+    "score": 1.72,
+    "legend": {
+     "0": "None",
+     "1": "Weak",
+     "2": "Decent",
+     "3": "Strong"
+    },
+    "probabilities": {
+     "0": 0.05,
+     "1": 0.32,
+     "2": 0.49,
+     "3": 0.14
+    },
+    "confidence": 0.44
+   },
+   "native": {
+    "type": "noul",
+    "noul": 0.48
+   },
+   "risk": {
+    "type": "noul",
+    "noul": 0.37
+   },
+   "next_fix": {
+    "type": "choice",
+    "choice": "outcome",
+    "probabilities": {
+     "hook1": 0.24,
+     "product": 0.04,
+     "outcome": 0.39,
+     "persona": 0.15,
+     "cta": 0.18
+    },
+    "confidence": 0.24
+   }
+  }
+ },
+ "pv-law-motionsum-4x5": {
+  "score": 51.3,
+  "band": "Average (1–2%)",
+  "risk": 0.38,
+  "fix": "outcome",
+  "backend": "venice-fallback",
+  "scored_at": "2026-12-14 09:14",
+  "answers": {
+   "stop": {
+    "type": "noul",
+    "noul": 0.54
+   },
+   "hook": {
+    "type": "score",
+    "score": 2.02,
+    "legend": {
+     "0": "Scrolled past without registering",
+     "1": "Noticed but kept moving",
+     "2": "Watched most of it",
+     "3": "Watched to the end",
+     "4": "Would share or comment"
+    },
+    "probabilities": {
+     "0": 0.01,
+     "1": 0.25,
+     "2": 0.46,
+     "3": 0.27,
+     "4": 0.01
+    },
+    "confidence": 0.53
+   },
+   "clarity": {
+    "type": "score",
+    "score": 1.81,
+    "legend": {
+     "0": "Confusing",
+     "1": "Clear after effort",
+     "2": "Clear immediately",
+     "3": "Clear and personally relevant"
+    },
+    "probabilities": {
+     "0": 0.06,
+     "1": 0.36,
+     "2": 0.28,
+     "3": 0.3
+    },
+    "confidence": 0.06
+   },
+   "brand": {
+    "type": "score",
+    "score": 1,
+    "legend": {
+     "0": "No",
+     "1": "Barely",
+     "2": "Probably",
+     "3": "Yes, memorable"
+    },
+    "probabilities": {
+     "0": 0.21,
+     "1": 0.6,
+     "2": 0.17,
+     "3": 0.02
+    },
+    "confidence": 0.58
+   },
+   "cta": {
+    "type": "score",
+    "score": 1.69,
+    "legend": {
+     "0": "None",
+     "1": "Weak",
+     "2": "Decent",
+     "3": "Strong"
+    },
+    "probabilities": {
+     "0": 0.05,
+     "1": 0.35,
+     "2": 0.47,
+     "3": 0.13
+    },
+    "confidence": 0.42
+   },
+   "native": {
+    "type": "noul",
+    "noul": 0.48
+   },
+   "risk": {
+    "type": "noul",
+    "noul": 0.38
+   },
+   "next_fix": {
+    "type": "choice",
+    "choice": "outcome",
+    "probabilities": {
+     "hook1": 0.23,
+     "product": 0.03,
+     "outcome": 0.35,
+     "persona": 0.19,
+     "cta": 0.2
+    },
+    "confidence": 0.19
+   }
+  }
+ },
+ "pv-law-motionsum-1x1": {
+  "score": 50.6,
+  "band": "Average (1–2%)",
+  "risk": 0.36,
+  "fix": "outcome",
+  "backend": "venice-fallback",
+  "scored_at": "2026-12-14 09:14",
+  "answers": {
+   "stop": {
+    "type": "noul",
+    "noul": 0.52
+   },
+   "hook": {
+    "type": "score",
+    "score": 2.04,
+    "legend": {
+     "0": "Scrolled past without registering",
+     "1": "Noticed but kept moving",
+     "2": "Watched most of it",
+     "3": "Watched to the end",
+     "4": "Would share or comment"
+    },
+    "probabilities": {
+     "0": 0,
+     "1": 0.24,
+     "2": 0.47,
+     "3": 0.28,
+     "4": 0.01
+    },
+    "confidence": 0.55
+   },
+   "clarity": {
+    "type": "score",
+    "score": 1.81,
+    "legend": {
+     "0": "Confusing",
+     "1": "Clear after effort",
+     "2": "Clear immediately",
+     "3": "Clear and personally relevant"
+    },
+    "probabilities": {
+     "0": 0.04,
+     "1": 0.39,
+     "2": 0.29,
+     "3": 0.28
+    },
+    "confidence": 0.11
+   },
+   "brand": {
+    "type": "score",
+    "score": 0.96,
+    "legend": {
+     "0": "No",
+     "1": "Barely",
+     "2": "Probably",
+     "3": "Yes, memorable"
+    },
+    "probabilities": {
+     "0": 0.22,
+     "1": 0.62,
+     "2": 0.14,
+     "3": 0.02
+    },
+    "confidence": 0.6
+   },
+   "cta": {
+    "type": "score",
+    "score": 1.67,
+    "legend": {
+     "0": "None",
+     "1": "Weak",
+     "2": "Decent",
+     "3": "Strong"
+    },
+    "probabilities": {
+     "0": 0.04,
+     "1": 0.36,
+     "2": 0.5,
+     "3": 0.1
+    },
+    "confidence": 0.46
+   },
+   "native": {
+    "type": "noul",
+    "noul": 0.45
+   },
+   "risk": {
+    "type": "noul",
+    "noul": 0.36
+   },
+   "next_fix": {
+    "type": "choice",
+    "choice": "outcome",
+    "probabilities": {
+     "hook1": 0.25,
+     "product": 0.05,
+     "outcome": 0.4,
+     "persona": 0.12,
+     "cta": 0.18
+    },
+    "confidence": 0.25
+   }
+  }
+ },
+ "pv-law-deadline-9x16": {
+  "score": 47.9,
+  "band": "Average (1–2%)",
+  "risk": 0.25,
+  "fix": "outcome",
+  "backend": "venice-fallback",
+  "scored_at": "2026-12-14 09:14",
+  "answers": {
+   "stop": {
+    "type": "noul",
+    "noul": 0.5
+   },
+   "hook": {
+    "type": "score",
+    "score": 1.93,
+    "legend": {
+     "0": "Scrolled past without registering",
+     "1": "Noticed but kept moving",
+     "2": "Watched most of it",
+     "3": "Watched to the end",
+     "4": "Would share or comment"
+    },
+    "probabilities": {
+     "0": 0.01,
+     "1": 0.28,
+     "2": 0.48,
+     "3": 0.22,
+     "4": 0.01
+    },
+    "confidence": 0.55
+   },
+   "clarity": {
+    "type": "score",
+    "score": 1.65,
+    "legend": {
+     "0": "Confusing",
+     "1": "Clear after effort",
+     "2": "Clear immediately",
+     "3": "Clear and personally relevant"
+    },
+    "probabilities": {
+     "0": 0.12,
+     "1": 0.39,
+     "2": 0.2,
+     "3": 0.29
+    },
+    "confidence": 0.1
+   },
+   "brand": {
+    "type": "score",
+    "score": 0.94,
+    "legend": {
+     "0": "No",
+     "1": "Barely",
+     "2": "Probably",
+     "3": "Yes, memorable"
+    },
+    "probabilities": {
+     "0": 0.21,
+     "1": 0.65,
+     "2": 0.13,
+     "3": 0.01
+    },
+    "confidence": 0.64
+   },
+   "cta": {
+    "type": "score",
+    "score": 1.71,
+    "legend": {
+     "0": "None",
+     "1": "Weak",
+     "2": "Decent",
+     "3": "Strong"
+    },
+    "probabilities": {
+     "0": 0.05,
+     "1": 0.32,
+     "2": 0.5,
+     "3": 0.13
+    },
+    "confidence": 0.45
+   },
+   "native": {
+    "type": "noul",
+    "noul": 0.39
+   },
+   "risk": {
+    "type": "noul",
+    "noul": 0.25
+   },
+   "next_fix": {
+    "type": "choice",
+    "choice": "outcome",
+    "probabilities": {
+     "hook1": 0.35,
+     "product": 0.03,
+     "outcome": 0.36,
+     "persona": 0.18,
+     "cta": 0.08
+    },
+    "confidence": 0.2
+   }
+  }
+ },
+ "pv-law-deadline-4x5": {
+  "score": 48.8,
+  "band": "Average (1–2%)",
+  "risk": 0.29,
+  "fix": "outcome",
+  "backend": "venice-fallback",
+  "scored_at": "2026-12-14 09:14",
+  "answers": {
+   "stop": {
+    "type": "noul",
+    "noul": 0.49
+   },
+   "hook": {
+    "type": "score",
+    "score": 1.96,
+    "legend": {
+     "0": "Scrolled past without registering",
+     "1": "Noticed but kept moving",
+     "2": "Watched most of it",
+     "3": "Watched to the end",
+     "4": "Would share or comment"
+    },
+    "probabilities": {
+     "0": 0.01,
+     "1": 0.28,
+     "2": 0.46,
+     "3": 0.24,
+     "4": 0.01
+    },
+    "confidence": 0.53
+   },
+   "clarity": {
+    "type": "score",
+    "score": 1.7,
+    "legend": {
+     "0": "Confusing",
+     "1": "Clear after effort",
+     "2": "Clear immediately",
+     "3": "Clear and personally relevant"
+    },
+    "probabilities": {
+     "0": 0.08,
+     "1": 0.41,
+     "2": 0.24,
+     "3": 0.27
+    },
+    "confidence": 0.14
+   },
+   "brand": {
+    "type": "score",
+    "score": 1.01,
+    "legend": {
+     "0": "No",
+     "1": "Barely",
+     "2": "Probably",
+     "3": "Yes, memorable"
+    },
+    "probabilities": {
+     "0": 0.18,
+     "1": 0.65,
+     "2": 0.16,
+     "3": 0.01
+    },
+    "confidence": 0.64
+   },
+   "cta": {
+    "type": "score",
+    "score": 1.98,
+    "legend": {
+     "0": "None",
+     "1": "Weak",
+     "2": "Decent",
+     "3": "Strong"
+    },
+    "probabilities": {
+     "0": 0.02,
+     "1": 0.21,
+     "2": 0.54,
+     "3": 0.23
+    },
+    "confidence": 0.52
+   },
+   "native": {
+    "type": "noul",
+    "noul": 0.34
+   },
+   "risk": {
+    "type": "noul",
+    "noul": 0.29
+   },
+   "next_fix": {
+    "type": "choice",
+    "choice": "outcome",
+    "probabilities": {
+     "hook1": 0.34,
+     "product": 0.04,
+     "outcome": 0.39,
+     "persona": 0.16,
+     "cta": 0.07
+    },
+    "confidence": 0.24
+   }
+  }
+ },
+ "pv-law-deadline-1x1": {
+  "score": 48.7,
+  "band": "Average (1–2%)",
+  "risk": 0.25,
+  "fix": "outcome",
+  "backend": "venice-fallback",
+  "scored_at": "2026-12-14 09:14",
+  "answers": {
+   "stop": {
+    "type": "noul",
+    "noul": 0.49
+   },
+   "hook": {
+    "type": "score",
+    "score": 2.02,
+    "legend": {
+     "0": "Scrolled past without registering",
+     "1": "Noticed but kept moving",
+     "2": "Watched most of it",
+     "3": "Watched to the end",
+     "4": "Would share or comment"
+    },
+    "probabilities": {
+     "0": 0.01,
+     "1": 0.23,
+     "2": 0.49,
+     "3": 0.26,
+     "4": 0.01
+    },
+    "confidence": 0.56
+   },
+   "clarity": {
+    "type": "score",
+    "score": 1.65,
+    "legend": {
+     "0": "Confusing",
+     "1": "Clear after effort",
+     "2": "Clear immediately",
+     "3": "Clear and personally relevant"
+    },
+    "probabilities": {
+     "0": 0.11,
+     "1": 0.39,
+     "2": 0.24,
+     "3": 0.26
+    },
+    "confidence": 0.13
+   },
+   "brand": {
+    "type": "score",
+    "score": 0.87,
+    "legend": {
+     "0": "No",
+     "1": "Barely",
+     "2": "Probably",
+     "3": "Yes, memorable"
+    },
+    "probabilities": {
+     "0": 0.27,
+     "1": 0.6,
+     "2": 0.12,
+     "3": 0.01
+    },
+    "confidence": 0.59
+   },
+   "cta": {
+    "type": "score",
+    "score": 1.91,
+    "legend": {
+     "0": "None",
+     "1": "Weak",
+     "2": "Decent",
+     "3": "Strong"
+    },
+    "probabilities": {
+     "0": 0.03,
+     "1": 0.23,
+     "2": 0.54,
+     "3": 0.2
+    },
+    "confidence": 0.51
+   },
+   "native": {
+    "type": "noul",
+    "noul": 0.37
+   },
+   "risk": {
+    "type": "noul",
+    "noul": 0.25
+   },
+   "next_fix": {
+    "type": "choice",
+    "choice": "outcome",
+    "probabilities": {
+     "hook1": 0.33,
+     "product": 0.03,
+     "outcome": 0.38,
+     "persona": 0.14,
+     "cta": 0.12
+    },
+    "confidence": 0.22
+   }
+  }
+ },
+ "pv-law-depo-9x16": {
+  "score": 51.4,
+  "band": "Average (1–2%)",
+  "risk": 0.45,
+  "fix": "hook1",
+  "backend": "venice-fallback",
+  "scored_at": "2026-12-14 09:14",
+  "answers": {
+   "stop": {
+    "type": "noul",
+    "noul": 0.44
+   },
+   "hook": {
+    "type": "score",
+    "score": 2.08,
+    "legend": {
+     "0": "Scrolled past without registering",
+     "1": "Noticed but kept moving",
+     "2": "Watched most of it",
+     "3": "Watched to the end",
+     "4": "Would share or comment"
+    },
+    "probabilities": {
+     "0": 0.01,
+     "1": 0.23,
+     "2": 0.43,
+     "3": 0.32,
+     "4": 0.01
+    },
+    "confidence": 0.51
+   },
+   "clarity": {
+    "type": "score",
+    "score": 2.1,
+    "legend": {
+     "0": "Confusing",
+     "1": "Clear after effort",
+     "2": "Clear immediately",
+     "3": "Clear and personally relevant"
+    },
+    "probabilities": {
+     "0": 0.05,
+     "1": 0.25,
+     "2": 0.26,
+     "3": 0.44
+    },
+    "confidence": 0.09
+   },
+   "brand": {
+    "type": "score",
+    "score": 0.93,
+    "legend": {
+     "0": "No",
+     "1": "Barely",
+     "2": "Probably",
+     "3": "Yes, memorable"
+    },
+    "probabilities": {
+     "0": 0.25,
+     "1": 0.58,
+     "2": 0.15,
+     "3": 0.02
+    },
+    "confidence": 0.56
+   },
+   "cta": {
+    "type": "score",
+    "score": 2.02,
+    "legend": {
+     "0": "None",
+     "1": "Weak",
+     "2": "Decent",
+     "3": "Strong"
+    },
+    "probabilities": {
+     "0": 0.02,
+     "1": 0.21,
+     "2": 0.49,
+     "3": 0.28
+    },
+    "confidence": 0.47
+   },
+   "native": {
+    "type": "noul",
+    "noul": 0.41
+   },
+   "risk": {
+    "type": "noul",
+    "noul": 0.45
+   },
+   "next_fix": {
+    "type": "choice",
+    "choice": "hook1",
+    "probabilities": {
+     "hook1": 0.33,
+     "product": 0.09,
+     "outcome": 0.26,
+     "persona": 0.15,
+     "cta": 0.17
+    },
+    "confidence": 0.16
+   }
+  }
+ },
+ "pv-law-depo-4x5": {
+  "score": 55.7,
+  "band": "Average (1–2%)",
+  "risk": 0.57,
+  "fix": "hook1",
+  "backend": "venice-fallback",
+  "scored_at": "2026-12-14 09:14",
+  "answers": {
+   "stop": {
+    "type": "noul",
+    "noul": 0.38
+   },
+   "hook": {
+    "type": "score",
+    "score": 2.38,
+    "legend": {
+     "0": "Scrolled past without registering",
+     "1": "Noticed but kept moving",
+     "2": "Watched most of it",
+     "3": "Watched to the end",
+     "4": "Would share or comment"
+    },
+    "probabilities": {
+     "0": 0.01,
+     "1": 0.13,
+     "2": 0.35,
+     "3": 0.49,
+     "4": 0.02
+    },
+    "confidence": 0.45
+   },
+   "clarity": {
+    "type": "score",
+    "score": 2.33,
+    "legend": {
+     "0": "Confusing",
+     "1": "Clear after effort",
+     "2": "Clear immediately",
+     "3": "Clear and personally relevant"
+    },
+    "probabilities": {
+     "0": 0.02,
+     "1": 0.17,
+     "2": 0.27,
+     "3": 0.54
+    },
+    "confidence": 0.33
+   },
+   "brand": {
+    "type": "score",
+    "score": 1.05,
+    "legend": {
+     "0": "No",
+     "1": "Barely",
+     "2": "Probably",
+     "3": "Yes, memorable"
+    },
+    "probabilities": {
+     "0": 0.21,
+     "1": 0.56,
+     "2": 0.2,
+     "3": 0.03
+    },
+    "confidence": 0.53
+   },
+   "cta": {
+    "type": "score",
+    "score": 2.43,
+    "legend": {
+     "0": "None",
+     "1": "Weak",
+     "2": "Decent",
+     "3": "Strong"
+    },
+    "probabilities": {
+     "0": 0.01,
+     "1": 0.09,
+     "2": 0.34,
+     "3": 0.56
+    },
+    "confidence": 0.45
+   },
+   "native": {
+    "type": "noul",
+    "noul": 0.4
+   },
+   "risk": {
+    "type": "noul",
+    "noul": 0.57
+   },
+   "next_fix": {
+    "type": "choice",
+    "choice": "hook1",
+    "probabilities": {
+     "hook1": 0.34,
+     "product": 0.04,
+     "outcome": 0.32,
+     "persona": 0.17,
+     "cta": 0.13
+    },
+    "confidence": 0.18
+   }
+  }
+ },
+ "pv-law-depo-1x1": {
+  "score": 55.2,
+  "band": "Average (1–2%)",
+  "risk": 0.49,
+  "fix": "hook1",
+  "backend": "venice-fallback",
+  "scored_at": "2026-12-14 09:14",
+  "answers": {
+   "stop": {
+    "type": "noul",
+    "noul": 0.5
+   },
+   "hook": {
+    "type": "score",
+    "score": 2.32,
+    "legend": {
+     "0": "Scrolled past without registering",
+     "1": "Noticed but kept moving",
+     "2": "Watched most of it",
+     "3": "Watched to the end",
+     "4": "Would share or comment"
+    },
+    "probabilities": {
+     "0": 0.01,
+     "1": 0.15,
+     "2": 0.38,
+     "3": 0.44,
+     "4": 0.02
+    },
+    "confidence": 0.39
+   },
+   "clarity": {
+    "type": "score",
+    "score": 2,
+    "legend": {
+     "0": "Confusing",
+     "1": "Clear after effort",
+     "2": "Clear immediately",
+     "3": "Clear and personally relevant"
+    },
+    "probabilities": {
+     "0": 0.02,
+     "1": 0.3,
+     "2": 0.32,
+     "3": 0.36
+    },
+    "confidence": 0.02
+   },
+   "brand": {
+    "type": "score",
+    "score": 1.03,
+    "legend": {
+     "0": "No",
+     "1": "Barely",
+     "2": "Probably",
+     "3": "Yes, memorable"
+    },
+    "probabilities": {
+     "0": 0.2,
+     "1": 0.59,
+     "2": 0.19,
+     "3": 0.02
+    },
+    "confidence": 0.57
+   },
+   "cta": {
+    "type": "score",
+    "score": 2.24,
+    "legend": {
+     "0": "None",
+     "1": "Weak",
+     "2": "Decent",
+     "3": "Strong"
+    },
+    "probabilities": {
+     "0": 0.02,
+     "1": 0.13,
+     "2": 0.45,
+     "3": 0.4
+    },
+    "confidence": 0.43
+   },
+   "native": {
+    "type": "noul",
+    "noul": 0.4
+   },
+   "risk": {
+    "type": "noul",
+    "noul": 0.49
+   },
+   "next_fix": {
+    "type": "choice",
+    "choice": "hook1",
+    "probabilities": {
+     "hook1": 0.35,
+     "product": 0.04,
+     "outcome": 0.26,
+     "persona": 0.19,
+     "cta": 0.16
+    },
+    "confidence": 0.19
+   }
+  }
  }
 }
